@@ -1,1 +1,1 @@
-# Design-and-Verification-of-8-bit-BCD-Multiplier-using-Double-Dabble-Method-using-Verilog-HDL
+# 8-bit_BCD_Multiplier
